@@ -1,19 +1,19 @@
 import ContactMapCard from "@/components/common/ContactMapCard";
-import { useTranslations } from "next-intl";
+// import { useTranslations } from "next-intl";
 export default function ContactMap() {
-  const t = useTranslations("footer");
+  // const t = useTranslations("footer");
   return (
     <div id="offices">
       <ContactMapCard
-        title={t("location1.title")}
-        address={t("location1.desc")}
+        title={"Head Office - UK"}
+        address={"Leeds, South Yorkshire, United Kingdom, LS11 7HL"}
         // phone="+385 1 6064 420"
         // email="info.hr@dekra.com"
         hours="Workdays 08:30 – 16:30"
-        mapEmbedUrl="https://maps.google.com/maps?width=600&height=400&hl=en&q=Str.%20Sg.%20Constantin%20Moise%205%20D%20BUCURESTI%2C%20Loc.%20SECTORUL%206&t=&z=14&ie=UTF8&iwloc=B&output=embed" // Use the correct embed link
-        mapLink="https://www.google.com/maps/search/Str.+Sg.+Constantin+Moise+5+D+BUCURESTI,+Loc.+SECTORUL+6/@44.4294868,26.0369059,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MDQwMi4xIKXMDSoASAFQAw%3D%3D" // Optional
+        mapEmbedUrl="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d75394.17251200991!2d-1.6181320591896902!3d53.80607563523426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48793e4ada64bd99%3A0x51adbafd0213dca9!2sLeeds%2C%20UK!5e0!3m2!1sen!2sus!4v1771398938923!5m2!1sen!2sus" // Use the correct embed link
+        mapLink="https://www.google.com/maps/place/Leeds,+UK/@53.8060756,-1.6181321,12z/data=!3m1!4b1!4m6!3m5!1s0x48793e4ada64bd99:0x51adbafd0213dca9!8m2!3d53.8007554!4d-1.5490774!16zL20vMDRwM2M?hl=en&entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D" // Optional
       />
-      <ContactMapCard
+      {/* <ContactMapCard
         title={t("location2.title")}
         address={t("location2.desc")}
         // phone="+385 1 6064 420"
@@ -39,7 +39,7 @@ export default function ContactMap() {
         hours="Workdays 08:30 – 16:30"
         mapEmbedUrl="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2574.7642831663998!2d24.05906107688834!3d49.80929903332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae95d17d9c567%3A0xde33b3705cfaafa1!2sViking%20Business%20Center!5e0!3m2!1sen!2sbd!4v1761308278802!5m2!1sen!2sbd" // Use the correct embed link
         mapLink="https://www.google.com/maps/place/Viking+Business+Center/@49.809299,24.0590611,17z/data=!3m1!4b1!4m6!3m5!1s0x473ae95d17d9c567:0xde33b3705cfaafa1!8m2!3d49.8092956!4d24.061636!16s%2Fg%2F11pwptj52r?entry=ttu&g_ep=EgoyMDI1MTAyMC4wIKXMDSoASAFQAw%3D%3D" // Optional
-      />
+      /> */}
     </div>
   );
 }

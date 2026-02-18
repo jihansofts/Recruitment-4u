@@ -8,64 +8,64 @@ import {
   MapPin,
   Youtube,
 } from "lucide-react";
-import { FaTiktok, FaPinterestP } from "react-icons/fa";
+import {  FaPinterestP } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 
 const Footer = () => {
   const t = useTranslations("footer");
   const locations = [
     {
-      country: t("location1.title"),
-      address: t("location1.desc"),
+      country: "Head Office - UK",
+      address: "Leeds, South Yorkshire, United Kingdom, LS11 7HL",
     },
-    {
-      country: t("location2.title"),
-      address: t("location2.desc"),
-    },
-    {
-      country: t("location3.title"),
-      address: t("location3.desc"),
-    },
-    {
-      country: t("location4.title"),
-      address: t("location4.desc"),
-    },
+    // {
+    //   country: t("location2.title"),
+    //   address: t("location2.desc"),
+    // },
+    // {
+    //   country: t("location3.title"),
+    //   address: t("location3.desc"),
+    // },
+    // {
+    //   country: t("location4.title"),
+    //   address: t("location4.desc"),
+    // },
   ];
 
   const socialLinks = [
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/company/recruitment4u",
+      href: "https://www.linkedin.com/company/profi-staff01",
       label: "LinkedIn",
     },
     {
       icon: Facebook,
-      href: "https://www.facebook.com/recruitforu/",
+      href: "https://www.facebook.com/profi.staff01",
       label: "Facebook",
     },
     {
       icon: Instagram,
-      href: "https://www.instagram.com/recruitment.4u/",
+      href: "https://www.instagram.com/profi.staff01/",
       label: "Instagram",
     },
     {
       icon: Twitter,
-      href: "https://x.com/Recruitment4you",
+      href: "https://x.com/ProfiStaff01",
       label: "X (Twitter)",
     },
     {
       icon: Youtube,
-      href: "https://www.youtube.com/@recruitforu",
+      href: "https://www.youtube.com/@ProfiStaff01",
       label: "YouTube",
     },
-    {
-      icon: FaTiktok,
-      href: "https://www.tiktok.com/@recruitforu",
-      label: "TikTok",
-    },
+    // {
+    //   icon: FaTiktok,
+    //   href: "https://www.tiktok.com/@profi.staff01",
+    //   label: "TikTok",
+    // },
     {
       icon: FaPinterestP,
-      href: "https://www.pinterest.com/recruitment4u/",
+      href: "https://www.pinterest.com/profistaff01",
       label: "Pinterest",
     },
   ];
@@ -103,13 +103,13 @@ const Footer = () => {
                       "bg-transparent hover:bg-primary",
                       "text-primary",
                       "hover:text-primary-secondary",
-                      "flex items-center justify-center"
+                      "flex items-center justify-center",
                     )}
                     aria-label={social.label}>
                     <social.icon
                       className={cn(
                         "w-5 h-5 md:w-6 md:h-6",
-                        "transition-colors duration-300"
+                        "transition-colors duration-300",
                       )}
                     />
                   </Link>
@@ -147,7 +147,7 @@ const Footer = () => {
         <div className="border-t border-primary/10 mt-12 md:mt-16 pt-6 md:pt-8">
           <div className="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0">
             <div className="text-xs md:text-sm lg:text-base text-black text-center md:text-left">
-              {t("copyright")}
+              © 2026 Profi Staff. All rights reserved.
               {/* Copyright © {new Date().getFullYear()} Recruitment4u . All rights
               reserved. */}
             </div>

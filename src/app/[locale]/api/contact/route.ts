@@ -9,7 +9,7 @@ export async function POST(req: Request) {
     if (!email || !message) {
       return NextResponse.json(
         { error: "Email and message are required" },
-        { status: 400 }
+        { status: 400 },
       );
     }
 
@@ -24,8 +24,8 @@ export async function POST(req: Request) {
     });
 
     const mailOptions = {
-      from: `Recruitment 4U <${email}>`,
-      to: "recruitment4u.hrm@gmail.com",
+      from: `Profistaff <${email}>`,
+      to: "info@profistaff.top",
       subject: `${name}`,
       html: `
       <!DOCTYPE html>
@@ -33,7 +33,7 @@ export async function POST(req: Request) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recruitment 4U</title>
+    <title>Profistaff</title>
     <style>
         body {
             font-family: 'Arial', sans-serif;
@@ -154,10 +154,10 @@ export async function POST(req: Request) {
         </div>
         
         <div class="footer">
-            <p>© ${new Date().getFullYear()} Recruitment 4U. All rights reserved.</p>
+            <p>© ${new Date().getFullYear()} Profistaff. All rights reserved.</p>
             <p>
-                <a href="https://recruitment4u.com" style="color: #0056b3; text-decoration: none;">Website</a> | 
-                <a href="https://recruitment4u.com/privacy" style="color: #0056b3; text-decoration: none;">Privacy Policy</a>
+                <a href="https://profistaff.top" style="color: #0056b3; text-decoration: none;">Website</a> | 
+                <a href="https://profistaff.top/privacy" style="color: #0056b3; text-decoration: none;">Privacy Policy</a>
             </p>
         </div>
     </div>

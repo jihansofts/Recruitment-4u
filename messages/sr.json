@@ -56,7 +56,7 @@
     "title": "Модерне методе за враћање некадашњег сјаја пословања агенције",
     "accordionItems1": {
       "accordiontitle": "Пронађите најбоље кандидате.",
-      "contentdec": "Recruitment4u је специјализован за помоћ компанијама да се ослободе непотребних географских ограничења – тако да можете запослити најбољу особу на свету, а не само најбољу у близини."
+      "contentdec": "Profistaff је специјализован за помоћ компанијама да се ослободе непотребних географских ограничења – тако да можете запослити најбољу особу на свету, а не само најбољу у близини."
     },
     "accordionItems2": {
       "accordiontitle": "Аутоматизујте пословне процесе.",
@@ -151,7 +151,7 @@
     "phone": "Позивни број државе са телефонским бројем",
     "country": "Назив државе",
     "message": "Ваша порука",
-    "agre": "Желим да ме контактира представник Recruitment 4U из моје земље",
+    "agre": "Желим да ме контактира представник Profistaff из моје земље",
     "send": "Пошаљи"
   },
   "forcompanies": {
@@ -183,19 +183,19 @@
     },
     "service2": {
       "title": "ZAVARIVANJE I METALOPRERADA",
-      "desc": "Recruitment4u je jedina agencija u UK koja samostalno sprovodi testiranja u matičnim zemljama i rezultate deli sa zainteresovanim partnerima. Kao agencija ili izvođač, pokrivamo sve procese zavarivanja i kvalifikacije radnika."
+      "desc": "Profistaff je jedina agencija u UK koja samostalno sprovodi testiranja u matičnim zemljama i rezultate deli sa zainteresovanim partnerima. Kao agencija ili izvođač, pokrivamo sve procese zavarivanja i kvalifikacije radnika."
     },
     "service3": {
-      "title": "Recruitment4u AGRO",
-      "desc": "Recruitment4u Agro je projekat usmeren na zadovoljenje potreba primarnog sektora privrede. Regrutujemo radnike za domaće privrednike u poljoprivredi, stočarstvu i prehrambenoj industriji."
+      "title": "Profistaff AGRO",
+      "desc": "Profistaff Agro je projekat usmeren na zadovoljenje potreba primarnog sektora privrede. Regrutujemo radnike za domaće privrednike u poljoprivredi, stočarstvu i prehrambenoj industriji."
     },
     "service4": {
       "title": "UGOSTITELJSKI PROGRAM",
       "desc": "Ugostiteljski program je posebno organizovan sistem za regrutaciju i selekciju osoblja za rad u uslužnim delatnostima i turizmu. Povezujemo hotelijere sa radnicima u saradnji sa brojnim ugostiteljskim udruženjima."
     },
     "service5": {
-      "title": "Recruitment4u CONSTRUCT",
-      "desc": "Građevinarstvo je sektor sa najvećom potražnjom za stranim radnicima, ali i najvećim izazovima pri pronalaženju adekvatne radne snage. Recruitment4u Construct je projekat usmeren na pronalaženje kvalifikovane radne snage za ovaj sektor."
+      "title": "Profistaff CONSTRUCT",
+      "desc": "Građevinarstvo je sektor sa najvećom potražnjom za stranim radnicima, ali i najvećim izazovima pri pronalaženju adekvatne radne snage. Profistaff Construct je projekat usmeren na pronalaženje kvalifikovane radne snage za ovaj sektor."
     },
     "service6": {
       "title": "PRILAGOĐENA REGRUTACIJA",
@@ -205,7 +205,7 @@
       "title": "Često postavljana pitanja",
       "faq1": {
         "qus": "Iz kojih zemalja zapošljavate radnike?",
-        "ans": "Po uzoru na modele razvijenih zemalja Bliskog Istoka, Recruitment4u se specijalizovao za uvoz radne snage iz Nepala, Filipina i Indije."
+        "ans": "Po uzoru na modele razvijenih zemalja Bliskog Istoka, Profistaff se specijalizovao za uvoz radne snage iz Nepala, Filipina i Indije."
       },
       "faq2": {
         "qus": "Koliko traje proces zapošljavanja stranih radnika?",
@@ -366,7 +366,7 @@
     },
     "article2": {
       "title": "Način da uštedite vreme i novac",
-      "pera": "recruitment4U preuzima sve administrativne, pravne i finansijske obaveze, štedeći vreme vama i vašim zaposlenima."
+      "pera": "Profistaff preuzima sve administrativne, pravne i finansijske obaveze, štedeći vreme vama i vašim zaposlenima."
     },
     "article3": {
       "title": "Ogromna baza kandidata",
@@ -532,7 +532,7 @@
           ]
         },
         "title6": "Зашто да нам се придружите?",
-        "desc5": "У Recruitment 4U верујемо да су људи срце сваког великог пословања, као и систем који их доводи. Придружићете се живом, напредном тиму где су ваше идеје цењене, ваш раст подржан и ваш рад има видљив утицај.",
+        "desc5": "У Profistaff верујемо да су људи срце сваког великог пословања, као и систем који их доводи. Придружићете се живом, напредном тиму где су ваше идеје цењене, ваш раст подржан и ваш рад има видљив утицај.",
         "desc6": "Ово је ваша шанса да обликујете будућност начина на који запошљавамо не само за данас, већ и за оно што долази.",
         "btnApply": "Пријавите се. Заблистајте. Успејте"
       },
@@ -620,7 +620,7 @@
         "title": "Da li treba da se oslonite na agenciju koja naplaćuje visoku cenu? Stvari koje treba uzeti u obzir pre odabira regrutacijskog partnera za izgradnju sjajnog tima u Evropi."
       },
       "value3": {
-        "title": "Koliko brzo Recruitment-4u može da dovede strane radnike u Evropu? I koliko zapravo možemo da utičemo na rok odobrenja vize?"
+        "title": "Koliko brzo Profistaff može da dovede strane radnike u Evropu? I koliko zapravo možemo da utičemo na rok odobrenja vize?"
       }
     }
   },
@@ -921,11 +921,11 @@
         },
         {
           "type": "text",
-          "content": "<strong>Radite pametno sa Recruitment-4u: Vaš globalni partner u zapošljavanju</strong>"
+          "content": "<strong>Radite pametno sa Profistaff: Vaš globalni partner u zapošljavanju</strong>"
         },
         {
           "type": "text",
-          "content": "Zapošljavanje van Evrope je strateška odluka koja donosi dodatnu složenost. Verifikacija diploma, vize i pravna usklađenost nisu nešto što biste trebali rešavati sami. Tu nastupamo mi – Recruitment-4u."
+          "content": "Zapošljavanje van Evrope je strateška odluka koja donosi dodatnu složenost. Verifikacija diploma, vize i pravna usklađenost nisu nešto što biste trebali rešavati sami. Tu nastupamo mi – Profistaff."
         },
         {
           "type": "text",
@@ -933,7 +933,7 @@
         },
         {
           "type": "text",
-          "content": "Sa Recruitment-4u izbegavate uobičajene greške u međunarodnom zapošljavanju, štedite vreme, novac i resurse – a dobijate vrhunske globalne kandidate."
+          "content": "Sa Profistaff izbegavate uobičajene greške u međunarodnom zapošljavanju, štedite vreme, novac i resurse – a dobijate vrhunske globalne kandidate."
         },
         {
           "type": "image",
@@ -942,7 +942,7 @@
         },
         {
           "type": "text",
-          "content": "<strong>Kako Recruitment-4u pronalazi prave međunarodne kandidate</strong>"
+          "content": "<strong>Kako Profistaff pronalazi prave međunarodne kandidate</strong>"
         },
         {
           "type": "text",
@@ -958,7 +958,7 @@
         },
         {
           "type": "text",
-          "content": "<strong>Zašto izabrati globalnu agenciju kao što je Recruitment-4u?</strong>"
+          "content": "<strong>Zašto izabrati globalnu agenciju kao što je Profistaff?</strong>"
         },
         {
           "type": "text",
@@ -994,7 +994,7 @@
         },
         {
           "type": "text",
-          "content": "Recruitment-4u ispunjava sve kriterijume. Imamo globalni domet, analitički pristup i personalizovanu podršku."
+          "content": "Profistaff ispunjava sve kriterijume. Imamo globalni domet, analitički pristup i personalizovanu podršku."
         },
         {
           "type": "text",
@@ -1006,11 +1006,11 @@
         },
         {
           "type": "text",
-          "content": "Recruitment-4u povezuje kompanije sa globalnim stručnjacima koji se uklapaju u vašu kulturu, vrednosti i ciljeve – od IT sektora do zdravstva i finansija."
+          "content": "Profistaff povezuje kompanije sa globalnim stručnjacima koji se uklapaju u vašu kulturu, vrednosti i ciljeve – od IT sektora do zdravstva i finansija."
         },
         {
           "type": "text",
-          "content": "<strong>Spremni da proširite svoj tim van granica?</strong><br />Dozvolite Recruitment-4u da pojednostavi proces. Kontaktirajte nas već danas i pronađite prave kandidate brže."
+          "content": "<strong>Spremni da proširite svoj tim van granica?</strong><br />Dozvolite Profistaff da pojednostavi proces. Kontaktirajte nas već danas i pronađite prave kandidate brže."
         },
         {
           "type": "text",
@@ -1111,11 +1111,11 @@
         },
         {
           "type": "text",
-          "content": "Recruitment-4u – Pametno zapošljavanje za pametne kompanije širom Evrope"
+          "content": "Profistaff – Pametno zapošljavanje za pametne kompanije širom Evrope"
         },
         {
           "type": "text",
-          "content": "U Recruitment-4u pomažemo kompanijama iz Zaliva, Azije, Severne i Južne Amerike da pronađu izuzetne talente. Bilo da skalirate tehnološki startup, zapošljavate višejezične profesionalce ili se suočavate sa usklađenošću pri zapošljavanju preko granica - mi smo tu za vas."
+          "content": "U Profistaff pomažemo kompanijama iz Zaliva, Azije, Severne i Južne Amerike da pronađu izuzetne talente. Bilo da skalirate tehnološki startup, zapošljavate višejezične profesionalce ili se suočavate sa usklađenošću pri zapošljavanju preko granica - mi smo tu za vas."
         },
         {
           "type": "html",
@@ -1127,7 +1127,7 @@
         },
         {
           "type": "text",
-          "content": "Kontaktirajte Recruitment-4u danas - jer zapošljavanje u Evropi ne mora biti teško kada imate pravog partnera."
+          "content": "Kontaktirajte Profistaff danas - jer zapošljavanje u Evropi ne mora biti teško kada imate pravog partnera."
         }
       ]
     }
@@ -1145,7 +1145,7 @@
         },
         {
           "type": "text",
-          "content": "„Koliko brzo možemo dovesti kvalifikovane strane radnike u Evropu?“<br />„Može li Recruitment-4u ubrzati proces dobijanja vize?“<br />Hajde da razjasnimo stvari."
+          "content": "„Koliko brzo možemo dovesti kvalifikovane strane radnike u Evropu?“<br />„Može li Profistaff ubrzati proces dobijanja vize?“<br />Hajde da razjasnimo stvari."
         },
         {
           "type": "text",
@@ -1165,11 +1165,11 @@
         },
         {
           "type": "text",
-          "content": "<strong>Kako Recruitment-4u ubrzava proces</strong>"
+          "content": "<strong>Kako Profistaff ubrzava proces</strong>"
         },
         {
           "type": "text",
-          "content": "Iako ne kontrolišemo redove u ambasadama ili nacionalne imigracione odluke, Recruitment-4u igra ključnu ulogu u osiguravanju da sve ostalo ide brzo, glatko i u skladu."
+          "content": "Iako ne kontrolišemo redove u ambasadama ili nacionalne imigracione odluke, Profistaff igra ključnu ulogu u osiguravanju da sve ostalo ide brzo, glatko i u skladu."
         },
         {
           "type": "text",
@@ -1189,7 +1189,7 @@
         },
         {
           "type": "text",
-          "content": "<strong>3. Stručnost specifična za zemlju</strong><br />Recruitment-4u razume lokalne propise širom Evrope. Bilo da zapošljavate u Persijskom zalivu, Aziji, Severnoj ili Južnoj Americi ili bilo gde drugde u EU, pomažemo vam da:"
+          "content": "<strong>3. Stručnost specifična za zemlju</strong><br />Profistaff razume lokalne propise širom Evrope. Bilo da zapošljavate u Persijskom zalivu, Aziji, Severnoj ili Južnoj Americi ili bilo gde drugde u EU, pomažemo vam da:"
         },
         {
           "type": "html",
@@ -1201,7 +1201,7 @@
         },
         {
           "type": "text",
-          "content": "<strong>Šta ne kontrolišemo</strong><br />Da bude jasno: Recruitment-4u ne može:"
+          "content": "<strong>Šta ne kontrolišemo</strong><br />Da bude jasno: Profistaff ne može:"
         },
         {
           "type": "html",
@@ -1217,7 +1217,7 @@
         },
         {
           "type": "text",
-          "content": "Brže zapošljavanje nije u zaobilaženju pravila. Radi se o tome da znate šta je potrebno, kada podneti i kako to uraditi ispravno prvi put. Tu Recruitment-4u donosi stvarnu vrednost. Pomažemo vam da:"
+          "content": "Brže zapošljavanje nije u zaobilaženju pravila. Radi se o tome da znate šta je potrebno, kada podneti i kako to uraditi ispravno prvi put. Tu Profistaff donosi stvarnu vrednost. Pomažemo vam da:"
         },
         {
           "type": "html",
@@ -1233,11 +1233,11 @@
         },
         {
           "type": "text",
-          "content": "Ako širite svoju radnu snagu sa međunarodnim profesionalcima, rad sa Recruitment-4u vam daje prednost brzine, strukture i mira."
+          "content": "Ako širite svoju radnu snagu sa međunarodnim profesionalcima, rad sa Profistaff vam daje prednost brzine, strukture i mira."
         },
         {
           "type": "text",
-          "content": "<strong>Spremni ste za globalno zapošljavanje?</strong><br />Razgovarajmo o tome šta je moguće — i koliko brzo to možemo ostvariti.<br />Zakazite besplatnu konsultaciju sa stručnjakom Recruitment-4u već danas."
+          "content": "<strong>Spremni ste za globalno zapošljavanje?</strong><br />Razgovarajmo o tome šta je moguće — i koliko brzo to možemo ostvariti.<br />Zakazite besplatnu konsultaciju sa stručnjakom Profistaff već danas."
         }
       ]
     }
@@ -1245,13 +1245,13 @@
 
   "contactus": {
     "text": "KONTAKT",
-    "title": "Recruitment4u je tu za vas i sva vaša pitanja — i za kompanije i za tražioce posla.",
+    "title": "Profistaff je tu za vas i sva vaša pitanja — i za kompanije i za tražioce posla.",
     "btnText": "Kancelarije",
     "letscontact": "Hajde da se povežemo"
   },
   "footer": {
     "title": "O Nama",
-    "desc": "Recruitment4u je registrovan za aktivnosti posredovanja pri zapošljavanju i privremenom zapošljavanju radnika.",
+    "desc": "Profistaff je registrovan za aktivnosti posredovanja pri zapošljavanju i privremenom zapošljavanju radnika.",
     "title2": "Naše Globalno Prisustvo",
     "location1": {
       "title": "Rumunija",
@@ -1269,6 +1269,6 @@
       "title": "Украјина",
       "desc": "Viking Business Center, Зелена ул. 151, Лавов, Лавовска област, Украјина, 79000"
     },
-    "copyright": "Autorska prava © 2025 Recruitment4u. Sva prava zadržana."
+    "copyright": "Autorska prava © 2025 Profistaff. Sva prava zadržana."
   }
 }
